@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="green_primary">#1B6B3A</color>
+    <color name="green_dark">#144F2C</color>
+    <color name="green_light">#E8F5E9</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="gray_medium">#9E9E9E</color>
+    <color name="gray_dark">#424242</color>
+    <color name="bubble_sent">#1B6B3A</color>
+    <color name="bubble_received">#EEEEEE</color>
+    <color name="text_sent">#FFFFFF</color>
+    <color name="text_received">#212121</color>
+</resources>

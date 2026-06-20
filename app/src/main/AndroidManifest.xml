@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:name=".TourCircleApp"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.TourCircle_V2">
+
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="${MAPS_API_KEY}" />
+
+        <!-- Auth -->
+        <activity
+            android:name=".auth.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".auth.RegisterActivity"
+            android:exported="false" />
+
+        <!-- Main -->
+        <activity
+            android:name=".main.GroupSelectActivity"
+            android:exported="false" />
+        <activity
+            android:name=".main.MainActivity"
+            android:exported="false" />
+
+        <!-- Chat -->
+        <activity
+            android:name=".main.chat.ChatRoomActivity"
+            android:exported="false" />
+
+        <!-- Profile / Group -->
+        <activity
+            android:name=".main.profile.EditProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".main.profile.GroupMembersActivity"
+            android:exported="false" />
+        <activity
+            android:name=".main.profile.CreateGroupActivity"
+            android:exported="false" />
+        <activity
+            android:name=".main.profile.JoinGroupActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".main.profile.MemberProfileActivity"
+            android:exported="false" />
+
+        <!-- Tasks -->
+        <activity
+            android:name=".main.tasks.ItineraryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".main.tasks.LedgerActivity"
+            android:exported="false" />
+
+        <!-- Map extras -->
+        <activity
+            android:name=".main.map.GeofenceActivity"
+            android:exported="false" />
+
+        <!-- Location Foreground Service -->
+        <service
+            android:name=".service.LocationService"
+            android:exported="false"
+            android:foregroundServiceType="location" />
+
+    </application>
+
+</manifest>
